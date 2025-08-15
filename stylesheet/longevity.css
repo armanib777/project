@@ -1,0 +1,42 @@
+body h1 {
+   margin:0;
+   font-family: Arial, sans-serif;
+   color: rgb(191, 240, 16);
+   text-align: center;
+   font-size:10vh;
+   display: block;
+   background-color: rgb(105, 94, 206);
+   ;
+} 
+.PageIcon {
+    margin: 0;
+   width: 50vw;
+   height: vh;
+   object-fit:cover;
+   border-radius:25px;
+   border-color:black;
+   border-style:solid;
+   border-width:10px;
+
+}
+body h2 {
+   margin:20px;
+   font-family: Arial, sans-serif;
+   color: rgb(191, 240, 16);
+   text-align:center ;
+   font-size:5vh;
+   display: block;
+   background-color: rgb(105, 94, 206);
+   width: 60%;
+}
+
+
+body {
+    background-color: royalblue;
+}
+div.grid-container {
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    font-family:'Times New Roman', Times, serif;
+}
